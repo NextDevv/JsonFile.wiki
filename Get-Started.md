@@ -38,3 +38,21 @@ dependencies {
    implementation 'com.github.SpreestDev:JsonFile:V1.4.4'
 }
 ```
+
+# Create a file
+
+To begin we're going to create a new Json File:
+
+For java:
+
+```JAVA 
+JsonFile file = new JsonFile("parent directory", "file name")
+```
+
+For Kotlin:
+
+```KOTLIN
+val file = JsonFile("parent directory", "file name")
+```
+
+The "parent directory" is 
