@@ -1,1 +1,40 @@
-# Get started
+# Import JsonFile to your project
+
+Import the JitPack repository and the JsonFile dependency to your Gradle or Maven project
+
+### MAVEN
+
+#### Repository 
+```XML
+<repositories>
+   <repository>
+      <id>jitpack.io</id>
+      <url>https://jitpack.io</url>
+   </repository>
+</repositories>
+```
+
+#### Dependency 
+```XML
+<dependency>
+      <groupId>com.github.SpreestDev</groupId>
+      <artifactId>JsonFile</artifactId>
+      <version>V1.4.4</version>
+</dependency>
+```
+
+### GRADLE
+#### Repository 
+```GRADLE
+allprojects {
+   repositories {
+      maven { url 'https://jitpack.io' }
+   }
+}
+```
+#### Dependency 
+```GRADLE
+dependencies {
+   implementation 'com.github.SpreestDev:JsonFile:V1.4.4'
+}
+```
