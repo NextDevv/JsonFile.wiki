@@ -55,4 +55,4 @@ For Kotlin:
 val file = JsonFile("parent directory", "file name")
 ```
 
-The "parent directory" is 
+The "parent directory" is the path of the file or folder that you want to create or get your file
