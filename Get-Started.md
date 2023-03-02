@@ -56,3 +56,16 @@ val file = JsonFile("parent directory", "file name")
 ```
 
 The "parent directory" is the path of the file or folder that you want to create or get your file
+
+Then check if the file exists, if it doesn't exists create one
+For kotlin:
+```KOTLIN
+    if(!file.exists())
+        file.create()
+```
+
+For java:
+```JAVA
+    if(!file.exists())
+        file.create()
+```
